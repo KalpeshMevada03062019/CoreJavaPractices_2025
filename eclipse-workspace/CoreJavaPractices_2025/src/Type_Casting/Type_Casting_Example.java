@@ -1,10 +1,10 @@
 package Type_Casting;
-
+//Implicit (widening) - Auto-Up Casting : small → big
 public class Type_Casting_Example {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		// Implicit (widening) - Auto-Up Casting : small → big
+		
         int a = 5;
         double b = a;
 

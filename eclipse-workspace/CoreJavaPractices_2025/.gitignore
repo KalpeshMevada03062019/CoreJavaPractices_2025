@@ -1,1 +1,38 @@
-/bin/
+########################
+# Eclipse specific
+########################
+.classpath
+.project
+.settings/
+bin/
+tmp/
+
+########################
+# Java build outputs
+########################
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Maven / Gradle build directories
+target/
+out/
+build/
+
+########################
+# OS Files
+########################
+.DS_Store
+Thumbs.db
+
+########################
+# IDEs (optional support)
+########################
+# IntelliJ IDEA
+*.iml
+.idea/
+
+# VS Code Java
+.vscode/
