@@ -1,5 +1,19 @@
-package Static_NonStatic_Member;
+package Snd_Static_NonStatic_Member;
 
+/*A static member belongs to the class itself, NOT to an individual object.
+
+Meaning:
+
+- Shared by all objects
+- Memory allocated only once
+- Can be accessed without creating an object
+- Called using ClassName.member
+
+✔ Static members include:
+- Static variables
+- Static methods
+- Static blocks
+- Static classes (inner classes)*/
 
 class Student {
 
@@ -42,3 +56,17 @@ public class Static_NonStatic {
 	}
 
 }
+/*Non-Static Members (Instance Members)
+✔ Definition
+
+A non-static member belongs to the object (instance).
+Each object has its own copy.
+Meaning:
+- NOT shared
+- Memory allocated every time an object is created
+- To access them → create object first
+
+✔ Non-static members include:
+- Instance variables
+- Instance methods
+- Constructors*/

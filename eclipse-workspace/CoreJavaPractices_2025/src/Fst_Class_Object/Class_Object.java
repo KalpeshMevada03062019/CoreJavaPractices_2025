@@ -1,4 +1,4 @@
-package Class_Object;
+package Fst_Class_Object;
 
 class Student {
     // Properties (variables)
